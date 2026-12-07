@@ -1,63 +1,76 @@
-🛡️ Discord Token Protector
+# 🛡️ Discord Token Protector
 
-Advanced Discord Token Protection for Windows
+**A Windows-based security utility designed to help safeguard Discord authentication data against unauthorized access and token-stealing threats.**
 
-Discord Token Protector is a lightweight Windows security tool designed to help protect Discord user sessions and sensitive authentication tokens against token grabbers and unauthorized access.
+Developed by **WHITEHATS INDIA — WHITEHATS CORPORATION**, Discord Token Protector is a lightweight background security application focused on improving the protection of Discord-related authentication data on Windows systems.
 
-🚀 Features
+## Overview
 
-🛡️ Token Protection – Helps protect sensitive Discord authentication tokens against unauthorized access and token-grabbing attempts.
+Discord Token Protector is designed to operate continuously in the background, providing an additional layer of security for systems running the Discord desktop application.
 
-⚡ Background Protection – Designed to remain active in the background while your system is running.
+The application is intended to remain active throughout the system session, allowing its protection mechanisms and monitoring functionality to operate until the user explicitly terminates the process.
 
-🔄 Continuous Monitoring – Keeps running until the user manually ends the task.
+## Key Features
 
-🔍 Security Monitoring – Helps monitor potential threats targeting Discord-related data.
+- **Authentication Data Protection** — Designed to help safeguard sensitive Discord authentication information against unauthorized access.
+- **Continuous Background Operation** — Operates in the background without requiring constant user interaction.
+- **Security Monitoring** — Supports monitoring of potential threats targeting Discord-related authentication data.
+- **Persistent Runtime** — Remains active until manually terminated by the user.
+- **Lightweight Architecture** — Designed to minimize unnecessary system resource consumption.
+- **Windows Compatibility** — Developed for Windows desktop environments.
 
-💻 System-Level Operation – Runs directly on your Windows system.
+## System Requirements
 
-🔒 Lightweight Protection – Designed to provide background security without unnecessary interruptions.
+| Component | Requirement |
+|---|---|
+| Operating System | Windows 10 / Windows 11 |
+| Application | Discord Desktop |
+| Architecture | Specify supported architecture |
+| Permissions | Administrator privileges, if required |
 
-⚙️ How It Works
+## Installation & Usage
 
-Launch Discord Token Protector.
+1. Download the latest available release.
+2. Extract the downloaded archive.
+3. Locate `DiscordTokenProtector.exe`.
+4. Launch the application.
+5. Allow the application to run in the background.
+6. Terminate the process manually when protection is no longer required.
 
-The application runs in the background.
+## Security Considerations
 
-Protection remains active while the process is running.
+Discord Token Protector is intended as an additional defensive security measure. Its effectiveness depends on the protection mechanisms implemented in the application and the security configuration of the host system.
 
-The application continues operating until manually terminated through Task Manager or another supported exit method.
+For stronger account security, users should also:
 
-🖥️ Requirements
+- Enable Discord Two-Factor Authentication (2FA).
+- Keep Windows Defender and security definitions updated.
+- Avoid executing untrusted applications.
+- Download software only from trusted sources.
+- Keep Discord updated to the latest version.
 
-Windows 10 / Windows 11
+**Important:** No standalone security application can guarantee complete protection against every form of malware, credential theft, or unauthorized system access.
 
-Discord Desktop Application
+## Project Information
 
-Administrator privileges (if required by specific protection features)
+| Field | Details |
+|---|---|
+| Project | Discord Token Protector |
+| Platform | Windows |
+| Category | System Security Utility |
+| Developer | PHOENIX  |
+| Organization | WHITEHATS CORPORATION |
+| Distribution | Specify your license |
 
-📥 Installation
+## Developer
 
-Download the latest release.
+**WHITEHATS INDIA — WHITEHATS CORPORATION**
 
-Extract the downloaded files.
+Developing security-focused utilities and solutions with an emphasis on system protection, software security, and safer computing.
 
-Run DiscordTokenProtector.exe.
+---
 
-Keep the application running for continuous protection.
+**WHITEHATS INDIA**  
+*Security. Innovation. Protection.*
 
-⚠️ Disclaimer
-
-Discord Token Protector is intended for personal system security and defensive purposes.
-
-No security solution can guarantee complete protection against every form of malware, token theft, or unauthorized access.
-
-Always keep Windows and Discord updated, avoid suspicious downloads, and enable two-factor authentication.
-
-👨‍💻 Developer
-
-WHITEHATS INDIA — WHITEHATS CORPORATION
-
-Developed to improve Discord account security and promote safer computing.
-
-Stay Protected. Stay Secure. 🛡️
+🛡️ **Stay Protected. Stay Secure.**
